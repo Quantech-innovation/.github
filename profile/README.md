@@ -29,19 +29,23 @@ Two kinds of repository live here, and it is worth knowing which is which before
 **Source code you can read and run**
 
 - **[crypto-trading-bots](https://github.com/Quantech-innovation/crypto-trading-bots)** — the real
-  one. 369 source files, six projects, 624 tests. Start here.
+  one. 369 source files, six projects, 624 tests, all runnable offline. Start here.
 - **[pine-script-v6-toolkit](https://github.com/Quantech-innovation/pine-script-v6-toolkit)** — a
   single Pine v6 indicator: FVG and liquidity-sweep detection.
 
 **Write-ups with screenshots, and no source**
 
-Everything else. They document systems I built for clients, so the code is the client's and cannot
-be published — an MT5 dual-account trade copier, an options-flow ML workstation, a
-TradingView-to-Rithmic bridge, MQL5 Expert Advisors, NinjaScript strategies, Pine indicators. The
-READMEs explain the design and the screenshots show them running, but you will not find a `.py` or
-an `.mq5` file in them.
+Three repositories document systems I built for clients. The code belongs to the client, so it is
+not here — an options-flow ML workstation, an MT5 dual-account trade copier, and a sniper EA for
+MT5. The READMEs explain the design and the screenshots show them running, but you will not find a
+`.py` or an `.mq5` file in them.
 
-I would rather say that plainly than have you find out by opening three of them.
+I would rather say that plainly than have you find out by opening them.
+
+**Archived**
+
+Everything else is archived. They were short write-ups of client work with no code behind them, and
+a page of those does nobody any good. GitHub marks them as archived, which is what they are.
 
 More of my own work will move into the first group over time. The client work will not, and should
 not.
